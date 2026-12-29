@@ -31,13 +31,7 @@ What should the app show if a request times out while the phone is still online?
 
 <a href="https://github.com/ahmedjr5050/rateflow"><img src="https://raw.githubusercontent.com/ahmedjr5050/rateflow/main/docs/screenshots/rates-dark.png" width="160" alt="Five exchange rates against the Egyptian pound"> <img src="https://raw.githubusercontent.com/ahmedjr5050/rateflow/main/docs/screenshots/detail-dark.png" width="160" alt="Seven-day currency history"> <img src="https://raw.githubusercontent.com/ahmedjr5050/rateflow/main/docs/screenshots/offline-dark.png" width="160" alt="Last saved rates while offline"></a>
 
-[Architecture](https://github.com/ahmedjr5050/rateflow#architecture) · [Offline behavior](https://github.com/ahmedjr5050/rateflow#data-and-offline-behavior) · [Test coverage and checks](https://github.com/ahmedjr5050/rateflow#quality-checks)
-
-### Smaller Flutter examples
-
-- [Bookly](https://github.com/ahmedjr5050/bookly) · Independent Cubits for featured and recent books.
-- [Storefront](https://github.com/ahmedjr5050/ecommerce_app_bloc) · Product search, category browsing and API error states.
-- [Scholar Chat](https://github.com/ahmedjr5050/Chat_App-Firebase) · Email sign-in and a live Firestore message stream.
+[Architecture](https://github.com/ahmedjr5050/rateflow#architecture) · [Offline behavior](https://github.com/ahmedjr5050/rateflow#data-and-offline-behavior) · [Tests and checks](https://github.com/ahmedjr5050/rateflow#quality-checks)
 
 ## Tools I work with
 
@@ -45,4 +39,4 @@ What should the app show if a request times out while the phone is still online?
 **Data** · REST APIs, Dio, WebSockets, Firebase, SQLite, Hive  
 **Testing and releases** · flutter_test, mocktail, Crashlytics, GitHub Actions, Fastlane
 
-**Education** · Bachelor’s degree in Computers and Information, major in Computer Science · El Shrouk Academy, 2024
+**Education** · Bachelor’s degree in Computers and Information, major in Computer Science · El Shrouk Academy, May 2024
